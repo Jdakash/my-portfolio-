@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Jayadevaakash J builds embedded firmware and interfaces with STM32 and ESP32. Explore interactive project demos, internships, education, and his résumé.">
+  <title>Jayadevaakash J | Embedded Systems &amp; Firmware</title>
+  <link rel="icon" href="assets/jd.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{if(localStorage.getItem('jd-mode')==='dark')document.documentElement.dataset.mode='dark'}catch{}</script>
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+  <circle cx="12" cy="8" r="6" /></symbol>
+<symbol id="i-battery-charging" viewBox="0 0 24 24"><path d="M15 7h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2" />
+  <path d="M6 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h1" />
+  <path d="m11 7-3 5h4l-3 5" />
+  <line x1="22" x2="22" y1="11" y2="13" /></symbol>
+<symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></symbol>
+<symbol id="i-briefcase-business" viewBox="0 0 24 24"><path d="M12 12h.01" />
+  <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+  <path d="M22 13a18.15 18.15 0 0 1-20 0" />
+  <rect width="20" height="14" x="2" y="6" rx="2" /></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="m9 12 2 2 4-4" /></symbol>
+<symbol id="i-circuit-board" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M11 9h4a2 2 0 0 0 2-2V3" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="M7 21v-4a2 2 0 0 1 2-2h4" />
+  <circle cx="15" cy="15" r="2" /></symbol>
+<symbol id="i-cloud-cog" viewBox="0 0 24 24"><circle cx="12" cy="17" r="3" />
+  <path d="M4.2 15.1A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.2" />
+  <path d="m15.7 18.4-.9-.3" />
+  <path d="m9.2 15.9-.9-.3" />
+  <path d="m10.6 20.7.3-.9" />
+  <path d="m13.1 14.2.3-.9" />
+  <path d="m13.6 20.7-.4-1" />
+  <path d="m10.8 14.3-.4-1" />
+  <path d="m8.3 18.6 1-.4" />
+  <path d="m14.7 15.8 1-.4" /></symbol>
+<symbol id="i-code-xml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4" />
+  <path d="m6 8-4 4 4 4" />
+  <path d="m14.5 4-5 16" /></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol>
+<symbol id="i-cpu" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2" />
+  <rect width="6" height="6" x="9" y="9" rx="1" />
+  <path d="M15 2v2" />
+  <path d="M15 20v2" />
+  <path d="M2 15h2" />
+  <path d="M2 9h2" />
+  <path d="M20 15h2" />
+  <path d="M20 9h2" />
+  <path d="M9 2v2" />
+  <path d="M9 20v2" /></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <polyline points="7 10 12 15 17 10" />
+  <line x1="12" x2="12" y1="15" y2="3" /></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+  <circle cx="12" cy="12" r="3" /></symbol>
+<symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></symbol>
+<symbol id="i-folder-code" viewBox="0 0 24 24"><path d="M10 10.5 8 13l2 2.5" />
+  <path d="m14 10.5 2 2.5-2 2.5" />
+  <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z" /></symbol>
+<symbol id="i-folder-open" viewBox="0 0 24 24"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2" /></symbol>
+<symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+  <path d="M22 10v6" />
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol>
+<symbol id="i-grid-2x2" viewBox="0 0 24 24"><path d="M12 3v18" />
+  <path d="M3 12h18" />
+  <rect x="3" y="3" width="18" height="18" rx="2" /></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2" />
+  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" /></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12" />
+  <line x1="4" x2="20" y1="6" y2="6" />
+  <line x1="4" x2="20" y1="18" y2="18" /></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol>
+<symbol id="i-monitor-smartphone" viewBox="0 0 24 24"><path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8" />
+  <path d="M10 19v-3.96 3.15" />
+  <path d="M7 19h5" />
+  <rect width="6" height="10" x="16" y="12" rx="2" /></symbol>
+<symbol id="i-mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7" />
+  <path d="M12 6v4" /></symbol>
+<symbol id="i-panels-top-left" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M9 21V9" /></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1" />
+  <rect x="6" y="4" width="4" height="16" rx="1" /></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3" /></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="M12 5v14" /></symbol>
+<symbol id="i-radio" viewBox="0 0 24 24"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9" />
+  <path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5" />
+  <circle cx="12" cy="12" r="2" />
+  <path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5" />
+  <path d="M19.1 4.9C23 8.8 23 15.1 19.1 19" /></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+  <path d="M4 22h16" />
+  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /></symbol>
+<symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+  <path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+  <path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></symbol>
+<symbol id="i-amazonwebservices" viewBox="0 22 128 86"><path d="M108.59 26.148c-1.852 0-3.622.211-5.305.715-1.684.504-3.117 1.223-4.379 2.188a10.829 10.829 0 0 0-3.031 3.453c-.757 1.348-1.137 2.906-1.137 4.676 0 2.187.716 4.25 2.106 6.105 1.386 1.895 3.66 3.324 6.734 4.293l6.106 1.895c2.062.675 3.496 1.391 4.254 2.191.757.801 1.136 1.765 1.136 2.945 0 1.726-.758 3.074-2.191 4-1.43.925-3.492 1.391-6.145 1.391-1.687 0-3.328-.168-5.011-.504a23.102 23.102 0 0 1-4.633-1.476c-.421-.168-.801-.336-1.051-.418a2.357 2.357 0 0 0-.758-.13c-.634 0-.969.423-.969 1.305v2.149a2.919 2.919 0 0 0 .254 1.18c.168.38.629.8 1.305 1.18 1.094.628 2.734 1.179 4.84 1.683 2.105.504 4.297.758 6.484.758 2.15 0 4.129-.297 6.024-.883 1.808-.551 3.367-1.309 4.672-2.36 1.304-1.01 2.316-2.273 3.074-3.707.714-1.429 1.094-3.07 1.094-4.882 0-2.188-.633-4.168-1.938-5.895-1.304-1.727-3.491-3.074-6.523-4.043l-5.98-1.895c-2.23-.713-3.79-1.516-4.634-2.316-.84-.797-1.261-1.808-1.261-2.988 0-1.726.671-2.95 1.98-3.746 1.305-.801 3.199-1.18 5.598-1.18 2.988 0 5.683.547 8.086 1.64.714.337 1.261.508 1.597.508.633 0 .969-.463.969-1.347v-1.98c0-.59-.125-1.051-.379-1.391-.25-.378-.672-.715-1.262-1.051-.422-.254-1.011-.504-1.77-.758a32.528 32.528 0 0 0-2.398-.676c-.886-.168-1.769-.336-2.738-.46a21.347 21.347 0 0 0-2.82-.169zm-86.822.082c-2.316 0-4.508.254-6.57.801-2.063.505-3.831 1.137-5.303 1.895-.59.297-.97.59-1.18.883-.211.296-.293.8-.293 1.476v2.063c0 .882.293 1.304.883 1.304.168 0 .378-.043.674-.125.293-.086.796-.254 1.472-.547a33.416 33.416 0 0 1 4.547-1.433A19.176 19.176 0 0 1 20.547 32c3.242 0 5.513.633 6.863 1.938 1.304 1.303 1.98 3.534 1.98 6.734v3.074c-1.683-.379-3.283-.715-4.843-.926-1.558-.21-3.031-.336-4.461-.336-4.34 0-7.75 1.094-10.316 3.286-2.571 2.187-3.832 5.093-3.832 8.671 0 3.368 1.05 6.063 3.113 8.086 2.066 2.02 4.887 3.032 8.422 3.032 4.97 0 9.097-1.938 12.379-5.813a34.153 34.153 0 0 0 1.304 2.484 13.28 13.28 0 0 0 1.516 1.98c.422.38.844.59 1.266.59.334 0 .714-.128 1.093-.378l2.653-1.77c.546-.42.8-.843.8-1.261a1.86 1.86 0 0 0-.293-.97 22.469 22.469 0 0 1-1.347-3.03c-.297-.925-.465-2.19-.465-3.75h-.086V40c0-4.633-1.176-8.086-3.492-10.36-2.36-2.273-6.025-3.41-11.033-3.41zm19.58 1.012c-.676 0-1.012.379-1.012 1.051 0 .297.129.844.379 1.687l9.894 32.547c.254.8.547 1.387.887 1.641.336.297.84.422 1.598.422h3.62c.759 0 1.347-.125 1.684-.422.34-.293.591-.84.801-1.684l6.485-27.117 6.527 27.16c.168.84.46 1.387.8 1.684.337.292.883.422 1.684.422h3.621c.715 0 1.262-.167 1.598-.422.34-.253.633-.8.887-1.64L90.949 30.02c.168-.46.25-.797.293-1.051.043-.254.086-.466.086-.676 0-.715-.379-1.05-1.055-1.05H86.36c-.757 0-1.308.166-1.644.421-.293.25-.59.8-.84 1.64L76.59 57.517l-6.653-28.211c-.166-.8-.464-1.39-.8-1.64-.336-.298-.884-.423-1.684-.423h-3.367c-.758 0-1.348.167-1.688.422-.335.25-.588.8-.796 1.64l-6.57 27.876-7.075-27.875c-.25-.8-.504-1.39-.84-1.64-.297-.298-.844-.423-1.644-.423h-4.125zM21.64 47.496a31.816 31.816 0 0 1 3.96.25 34.401 34.401 0 0 1 3.872.719v1.765c0 1.435-.168 2.653-.422 3.665-.25 1.01-.758 1.895-1.43 2.695-1.137 1.262-2.484 2.187-4 2.695-1.516.504-2.949.758-4.336.758-1.937 0-3.41-.508-4.422-1.559-1.054-1.01-1.558-2.484-1.558-4.464 0-2.106.675-3.704 2.062-4.84 1.391-1.137 3.454-1.684 6.274-1.684zM118 73.348c-4.432.063-9.664 1.052-13.621 3.832-1.223.883-1.012 2.062.336 1.894 4.508-.547 14.44-1.726 16.21.547 1.77 2.23-1.976 11.62-3.663 15.79-.504 1.26.59 1.769 1.726.8 7.41-6.231 9.348-19.242 7.832-21.137-.757-.925-4.388-1.79-8.82-1.726zM1.63 75.859c-.926.116-1.347 1.236-.368 2.121 16.508 14.902 38.359 23.872 62.613 23.872 17.305 0 37.43-5.43 51.281-15.66 2.273-1.689.298-4.254-2.02-3.204-15.533 6.57-32.421 9.77-47.788 9.77-22.778 0-44.8-6.273-62.653-16.633-.39-.231-.755-.304-1.064-.266z"/></symbol>
+<symbol id="i-c" viewBox="0 0 128 128"><path d="M117.5 33.5l.3-.2c-.6-1.1-1.5-2.1-2.4-2.6L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.3.9 3.4l-.2.1c.5.8 1.2 1.5 1.9 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c.1-.8 0-1.7-.4-2.6zM64 88.5c9.1 0 17.1-5 21.3-12.4l12.9 7.6c-6.8 11.8-19.6 19.8-34.2 19.8-21.8 0-39.5-17.7-39.5-39.5S42.2 24.5 64 24.5c14.7 0 27.5 8.1 34.3 20l-13 7.5C81.1 44.5 73.1 39.5 64 39.5c-13.5 0-24.5 11-24.5 24.5s11 24.5 24.5 24.5z"/></symbol>
+<symbol id="i-espressif" viewBox="0 0 24 24"><path d="M12.926 19.324a7.6 7.6 0 00-2.983-6.754 7.44 7.44 0 00-3.828-1.554.697.697 0 01-.606-.731.674.674 0 01.743-.617 8.97 8.97 0 018 9.805 7.828 7.828 0 01-.298 1.542l1.989.56a11.039 11.039 0 001.714-.651 12.159 12.159 0 00.217-2.343A12.57 12.57 0 007.212 6.171a5.53 5.53 0 00-2 0 4.354 4.354 0 00-2.16 1.337 4.274 4.274 0 001.909 6.856 9.896 9.896 0 001.074.195 4.011 4.011 0 013.337 3.954 3.965 3.965 0 01-.64 2.16l1.371.88a10.182 10.182 0 002.057.342 7.52 7.52 0 00.754-2.628m.16 4.73A13.073 13.073 0 01.001 10.983 12.982 12.982 0 013.83 1.737l.743.697a12.067 12.067 0 000 17.141 12.067 12.067 0 0017.141 0l.697.697a12.97 12.97 0 01-9.336 3.726M24 10.993A10.993 10.993 0 0012.949 0c-.389 0-.766 0-1.143.057l-.252.732a18.912 18.912 0 0111.588 11.576l.731-.263c0-.366.069-.732.069-1.143m-1.269 5.165A17.53 17.53 0 007.818 1.27a11.119 11.119 0 00-2.457 1.77v1.635A13.919 13.919 0 0119.268 18.57h1.634a11.713 11.713 0 001.771-2.446M7.92 17.884a1.691 1.691 0 11-1.69-1.691 1.691 1.691 0 011.69 1.691"/></symbol>
+<symbol id="i-flutter" viewBox="0 0 128 128"><path d="M12.3 64.2L76.3 0h39.4L32.1 83.6zM76.3 128h39.4L81.6 93.9l34.1-34.8H76.3L42.2 93.5z"/></symbol>
+<symbol id="i-git" viewBox="0 0 128 128"><path d="M124.742 58.378L69.625 3.264c-3.172-3.174-8.32-3.174-11.497 0L46.685 14.71l14.518 14.518c3.375-1.139 7.243-.375 9.932 2.314a9.66 9.66 0 012.293 9.993L87.42 55.529c3.385-1.167 7.292-.413 9.994 2.295 3.78 3.777 3.78 9.9 0 13.679a9.673 9.673 0 01-13.683 0 9.677 9.677 0 01-2.105-10.521L68.578 47.933l-.002 34.341a9.708 9.708 0 012.559 1.828c3.779 3.777 3.779 9.898 0 13.683-3.779 3.777-9.904 3.777-13.679 0-3.778-3.784-4.088-9.905-.311-13.683.934-.933 1.855-1.638 2.855-2.11V47.333c-1-.472-1.92-1.172-2.856-2.111-2.861-2.86-3.396-7.06-1.928-10.576L40.983 20.333 3.229 58.123c-3.175 3.177-3.155 8.325.02 11.5l55.126 55.114c3.173 3.174 8.325 3.174 11.503 0l54.86-54.858c3.175-3.176 3.178-8.327.004-11.501z"/></symbol>
+<symbol id="i-java" viewBox="0 0 128 128"><path d="M47.617 98.12c-19.192 5.362 11.677 16.439 36.115 5.969-4.003-1.556-6.874-3.351-6.874-3.351-10.897 2.06-15.952 2.222-25.844 1.092-8.164-.935-3.397-3.71-3.397-3.71zm33.189-10.46c-14.444 2.779-22.787 2.69-33.354 1.6-8.171-.845-2.822-4.805-2.822-4.805-21.137 7.016 11.767 14.977 41.309 6.336-3.14-1.106-5.133-3.131-5.133-3.131zm11.319-60.575c.001 0-42.731 10.669-22.323 34.187 6.024 6.935-1.58 13.17-1.58 13.17s15.289-7.891 8.269-17.777c-6.559-9.215-11.587-13.793 15.634-29.58zm9.998 81.144s3.529 2.91-3.888 5.159c-14.102 4.272-58.706 5.56-71.095.171-4.45-1.938 3.899-4.625 6.526-5.192 2.739-.593 4.303-.485 4.303-.485-4.952-3.487-32.013 6.85-13.742 9.815 49.821 8.076 90.817-3.637 77.896-9.468zM85 77.896c2.395-1.634 5.703-3.053 5.703-3.053s-9.424 1.685-18.813 2.474c-11.494.964-23.823 1.154-30.012.326-14.652-1.959 8.033-7.348 8.033-7.348s-8.812-.596-19.644 4.644C17.455 81.134 61.958 83.958 85 77.896zm5.609 15.145c-.108.29-.468.616-.468.616 31.273-8.221 19.775-28.979 4.822-23.725-1.312.464-2 1.543-2 1.543s.829-.334 2.678-.72c7.559-1.575 18.389 10.119-5.032 22.286zM64.181 70.069c-4.614-10.429-20.26-19.553.007-35.559C89.459 14.563 76.492 1.587 76.492 1.587c5.23 20.608-18.451 26.833-26.999 39.667-5.821 8.745 2.857 18.142 14.688 28.815zm27.274 51.748c-19.187 3.612-42.854 3.191-56.887.874 0 0 2.874 2.38 17.646 3.331 22.476 1.437 57-.8 57.816-11.436.001 0-1.57 4.032-18.575 7.231z"/></symbol>
+<symbol id="i-javascript" viewBox="0 0 128 128"><path d="M2 1v125h125V1H2zm66.119 106.513c-1.845 3.749-5.367 6.212-9.448 7.401-6.271 1.44-12.269.619-16.731-2.059-2.986-1.832-5.318-4.652-6.901-7.901l9.52-5.83c.083.035.333.487.667 1.071 1.214 2.034 2.261 3.474 4.319 4.485 2.022.69 6.461 1.131 8.175-2.427 1.047-1.81.714-7.628.714-14.065C58.433 78.073 58.48 68 58.48 58h11.709c0 11 .06 21.418 0 32.152.025 6.58.596 12.446-2.07 17.361zm48.574-3.308c-4.07 13.922-26.762 14.374-35.83 5.176-1.916-2.165-3.117-3.296-4.26-5.795 4.819-2.772 4.819-2.772 9.508-5.485 2.547 3.915 4.902 6.068 9.139 6.949 5.748.702 11.531-1.273 10.234-7.378-1.333-4.986-11.77-6.199-18.873-11.531-7.211-4.843-8.901-16.611-2.975-23.335 1.975-2.487 5.343-4.343 8.877-5.235l3.688-.477c7.081-.143 11.507 1.727 14.756 5.355.904.916 1.642 1.904 3.022 4.045-3.772 2.404-3.76 2.381-9.163 5.879-1.154-2.486-3.069-4.046-5.093-4.724-3.142-.952-7.104.083-7.926 3.403-.285 1.023-.226 1.975.227 3.665 1.273 2.903 5.545 4.165 9.377 5.926 11.031 4.474 14.756 9.271 15.672 14.981.882 4.916-.213 8.105-.38 8.581z"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+<symbol id="i-python" viewBox="0 0 128 128"><path d="M49.33 62h29.159C86.606 62 93 55.132 93 46.981V19.183c0-7.912-6.632-13.856-14.555-15.176-5.014-.835-10.195-1.215-15.187-1.191-4.99.023-9.612.448-13.805 1.191C37.098 6.188 35 10.758 35 19.183V30h29v4H23.776c-8.484 0-15.914 5.108-18.237 14.811-2.681 11.12-2.8 17.919 0 29.53C7.614 86.983 12.569 93 21.054 93H31V79.952C31 70.315 39.428 62 49.33 62zm-1.838-39.11c-3.026 0-5.478-2.479-5.478-5.545 0-3.079 2.451-5.581 5.478-5.581 3.015 0 5.479 2.502 5.479 5.581-.001 3.066-2.465 5.545-5.479 5.545zm74.789 25.921C120.183 40.363 116.178 34 107.682 34H97v12.981C97 57.031 88.206 65 78.489 65H49.33C41.342 65 35 72.326 35 80.326v27.8c0 7.91 6.745 12.564 14.462 14.834 9.242 2.717 17.994 3.208 29.051 0C85.862 120.831 93 116.549 93 108.126V97H64v-4h43.682c8.484 0 11.647-5.776 14.599-14.66 3.047-9.145 2.916-17.799 0-29.529zm-41.955 55.606c3.027 0 5.479 2.479 5.479 5.547 0 3.076-2.451 5.579-5.479 5.579-3.015 0-5.478-2.502-5.478-5.579 0-3.068 2.463-5.547 5.478-5.547z"/></symbol>
+<symbol id="i-react" viewBox="0 0 24 24"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></symbol>
+<symbol id="i-stmicroelectronics" viewBox="0 0 24 24"><path d="M 23.818 5.61 L 6.402 5.61 C 5.125 5.609 3.968 6.362 3.452 7.529 L 0.014 15.811 C -0.036 15.931 0.052 16.063 0.182 16.061 L 8.046 16.061 C 8.601 16.061 8.848 15.523 8.412 15.093 L 5.524 12.388 C 4.008 10.9 4.658 7.45 7.81 7.45 L 23.206 7.45 C 23.283 7.451 23.352 7.402 23.378 7.329 L 23.987 5.857 C 23.996 5.835 24.001 5.811 24 5.787 C 23.997 5.689 23.917 5.61 23.818 5.61 M 22.082 9.826 L 19.126 9.826 C 18.932 9.825 18.756 9.94 18.681 10.118 L 15.369 18.118 C 15.355 18.144 15.347 18.173 15.347 18.202 C 15.348 18.302 15.429 18.383 15.529 18.381 L 16.632 18.381 C 17.93 18.387 19.105 17.613 19.612 16.418 L 22.244 10.063 C 22.252 10.042 22.257 10.019 22.257 9.996 C 22.253 9.902 22.176 9.828 22.082 9.826 M 16.271 10.005 C 16.271 9.905 16.189 9.825 16.089 9.825 L 7.706 9.825 C 7.251 9.825 6.853 10.38 7.335 10.825 L 10.104 13.404 C 10.104 13.404 11.224 14.437 10.984 15.916 C 10.778 17.219 9.889 18.016 9.241 18.302 C 9.208 18.31 9.196 18.351 9.219 18.376 C 9.23 18.387 9.246 18.392 9.261 18.388 L 12.489 18.388 C 12.683 18.39 12.859 18.275 12.934 18.095 L 16.256 10.068 C 16.266 10.049 16.271 10.027 16.271 10.005"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to main content</a>
+<header id="masthead">
+  <div class="shell header-row">
+    <a class="mark" href="#home" aria-label="Jayadevaakash J, home"><img src="assets/jd.svg" alt="JD." width="64" height="37"></a>
+    <nav id="navigation" aria-label="Main">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#resume" class="btn dark resume-link"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Resume</a>
+      <button class="menu" type="button" aria-controls="navigation" aria-label="Open navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <button id="mode" type="button" aria-label="Switch to dark mode">
+        <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg>
+        <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress"></div>
+</header>
+<main id="main">
+  <section id="home" aria-label="Introduction">
+    <div class="hero">
+      <div class="shell hero-row">
+        <div class="hero-copy">
+          <p class="hello arrive"><span></span>Hi, I’m</p>
+          <h1 aria-label="Jayadevaakash J">Jayadevaakash J<span>.</span></h1>
+          <div class="role arrive"><span class="sr-only">Embedded systems engineer and firmware developer</span><span id="role" aria-hidden="true">Embedded Systems Engineer</span><span class="caret" aria-hidden="true"></span></div>
+          <p class="summary arrive">I’m an M.E. student at <strong>Thiagarajar College of Engineering</strong>. I build firmware and real-time interfaces for STM32 and ESP32 devices.</p>
+          <div class="actions arrive">
+            <a class="btn primary" href="#projects"><svg class="icon" aria-hidden="true"><use href="#i-grid-2x2"/></svg> View Projects</a>
+            <a class="btn secondary" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Get in Touch</a>
+          </div>
+          <div class="availability arrive">
+            <span><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Madurai, India</span>
+            <i></i>
+            <span><b class="status-dot"></b>Open to work</span>
+            <i></i>
+            <a class="linkedin" href="https://www.linkedin.com/in/jd-akash-9939782a6/" target="_blank" rel="noopener noreferrer" aria-label="Jayadevaakash J on LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a>
+          </div>
+        </div>
+        <div class="art">
+          <div class="grid-bg" aria-hidden="true"></div>
+          <div class="artboard">
+            <svg class="schematic" viewBox="0 0 600 600" aria-hidden="true" fill="none">
+              <defs>
+                <g id="trace">
+                  <path d="M146 344H59l-34-34h-70l-34-34h-80M152 321H62l-59-59h-75M142 360H50l-30-30h-96M125 227H64l-30-30h-73M115 243H55l-25-25h-42M477 227h85l52-52h145M506 239h75l43-43h58M510 302h86l38-38h130M510 317h93l30 30h38l24-24h97M520 385h100l45 45h92M511 402h100l58 58h79M132 439H-16l-36 36h-126"/>
+                  <path d="M533 287h53l49-49h45M127 381H83l-32 32h-85l-24 24h-79"/>
+                </g>
+                <pattern id="dots" x="0" y="0" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#86adff"/></pattern>
+              </defs>
+              <g stroke="#8bb1fb" stroke-width="1.3" opacity=".7"><use href="#trace"/></g>
+              <g stroke="#2966ff" opacity=".88" stroke-linecap="round" stroke-width="2.6" class="pulse-lines"><use href="#trace"/></g>
+              <g fill="#eef5ff" stroke="#6594f7" stroke-width="1.7">
+                <circle cx="-72" cy="262" r="4"/><circle cx="-76" cy="330" r="4"/><circle cx="-39" cy="197" r="4"/><circle cx="-12" cy="218" r="4"/><circle cx="682" cy="196" r="4"/><circle cx="680" cy="238" r="4"/><circle cx="620" cy="385" r="4"/><circle cx="-16" cy="439" r="4"/>
+              </g>
+              <path fill="url(#dots)" d="M40 97h70v54H40zM527 427h103v78H527z" opacity=".65"/>
+              <circle cx="300" cy="346" r="285" stroke="#74a0ff" stroke-opacity=".58"/>
+              <circle cx="300" cy="346" r="302" stroke="#598aff" stroke-opacity=".65" stroke-dasharray="2 8" class="orbit"/>
+              <circle cx="300" cy="346" r="266" stroke="#588afa" stroke-opacity=".45"/>
+              <g stroke="#396ff2" stroke-width="2.1">
+                <path d="M-19 379h16m-8-8v16M135 55h14m-7-7v14M568 110h16m-8-8v16M657 374h12m-6-6v12"/>
+              </g>
+              <g fill="#316cf8"><circle cx="92" cy="151" r="5"/><circle cx="581" cy="296" r="5"/><circle cx="487" cy="71" r="4"/><circle cx="25" cy="421" r="4"/></g>
+            </svg>
+            <div class="disc"></div>
+            <div class="satellites" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img class="portrait" src="assets/jayadevaakash.webp" alt="Jayadevaakash J in a charcoal blazer" fetchpriority="high" width="1254" height="1254">
+            <div class="chip chip-l" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-code-xml"/></svg></div>
+            <div class="chip chip-r" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="shell stack-row">
+        <div class="belt">
+          <ul class="tools" aria-label="Core technologies">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-c"/></svg>Embedded C</li><li><svg class="icon" aria-hidden="true"><use href="#i-stmicroelectronics"/></svg>STM32</li><li><svg class="icon" aria-hidden="true"><use href="#i-espressif"/></svg>ESP32</li><li><svg class="icon" aria-hidden="true"><use href="#i-react"/></svg>React</li><li><svg class="icon" aria-hidden="true"><use href="#i-flutter"/></svg>Flutter</li><li class="aws"><svg class="icon" aria-hidden="true"><use href="#i-amazonwebservices"/></svg>AWS</li><li><svg class="icon" aria-hidden="true"><use href="#i-git"/></svg>Git</li><li><svg class="icon" aria-hidden="true"><use href="#i-python"/></svg>Python</li><li><svg class="icon" aria-hidden="true"><use href="#i-javascript"/></svg>JavaScript</li><li><svg class="icon" aria-hidden="true"><use href="#i-java"/></svg>Java</li>
+          </ul>
+        </div>
+        <button type="button" id="motion" aria-label="Pause animations" title="Pause animations"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section class="section shell about" id="about">
+    <div data-reveal>
+      <p class="eyebrow">About me</p>
+      <h2>From software to<br><em>embedded systems.</em></h2>
+    </div>
+    <div data-reveal>
+      <p>My first development projects were websites and mobile apps. Now I work closer to the hardware. At <a class="org" href="https://www.pulzebatteries.com/" target="_blank" rel="noopener noreferrer">Pulze Batteries</a> in Coimbatore, I wrote firmware that turned battery readings into a live display on a 3.2-inch screen.</p>
+      <p>I’m pursuing my M.E. in Embedded Systems and Technologies in Madurai. I’m looking for roles in embedded systems, firmware development, and software engineering.</p>
+      <dl class="stats">
+        <div><dt>Projects</dt><dd>4</dd></div>
+        <div><dt>Internships</dt><dd>4</dd></div>
+        <div><dt>Certifications</dt><dd>4</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section id="projects" class="tint">
+    <div class="section shell">
+      <div class="heading" data-reveal>
+        <div><p class="eyebrow">Projects</p><h2>Selected work<em>.</em></h2></div>
+        <div class="filter" role="group" aria-label="Filter projects">
+          <button data-filter="all" aria-pressed="true">All</button><button data-filter="embedded" aria-pressed="false">Embedded</button><button data-filter="web" aria-pressed="false">Web</button>
+        </div>
+      </div>
+      <div class="projects">
+        <article data-type="embedded" data-reveal>
+          <div class="cover actual"><img src="assets/bms/p01-0.png" alt="Pulze BMS firmware home screen with 28 cells and pack voltage"><img src="assets/bms/p10-0.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/bms/p20-0.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/bms/p30-0.png" alt="" aria-hidden="true" loading="lazy"></div>
+          <div class="project-body">
+            <p class="category">R&amp;D internship · Pulze Batteries</p><h3>Battery Management System (BMS)</h3>
+            <p>I completed a 3.2-inch TFT display for monitoring pack voltage, cell temperatures, and alarms with the R&amp;D team in Coimbatore.</p>
+            <div class="tags"><span>STM32</span><span>Embedded C</span><span>TFT LCD</span></div>
+            <button class="details" data-project="battery" aria-label="Explore battery management display"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Explore project</button>
+          </div>
+        </article>
+        <article data-type="embedded" data-reveal>
+          <div class="cover water" aria-hidden="true">
+            <div class="sensor-board">
+              <div class="antenna"></div><div class="metal"><svg class="icon" aria-hidden="true"><use href="#i-espressif"/></svg><b>ESP32</b></div><div class="socket"></div>
+            </div>
+            <div class="wave-meter"><div class="water-fill"></div><span>62<small>%</small></span><div class="ticks"></div></div>
+          </div>
+          <div class="project-body">
+            <p class="category">Embedded project</p><h3>Water level alert system</h3>
+            <p>I wired a water sensor to an ESP32 to trigger a warning light and buzzer when the water rises too high.</p>
+            <div class="tags"><span>ESP32</span><span>ADC</span><span>GPIO34</span></div>
+            <button class="details" data-project="water" aria-label="Explore water level alert system"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Explore project</button>
+          </div>
+        </article>
+        <article data-type="web" data-reveal>
+          <div class="cover travel" aria-hidden="true">
+            <div class="travel-window"><div class="topbar"><i></i><i></i><i></i></div><div class="landscape"><b>Explore the<br>mountains.</b><span>Find a trip</span></div></div>
+          </div>
+          <div class="project-body">
+            <p class="category">Academic project</p><h3>Travel planning website</h3>
+            <p>I built a responsive travel site where visitors can filter packages, register, and book trips.</p>
+            <div class="tags"><span>JavaScript</span><span>Bootstrap</span><span>MySQL</span></div>
+            <button class="details" data-project="travel" aria-label="Explore travel planning website"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Explore project</button>
+          </div>
+        </article>
+        <article data-type="web" data-reveal>
+          <div class="cover quiz" aria-hidden="true">
+            <div class="quiz-card"><div class="quiz-star"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg></div><span>Quiz completed!</span><strong>10 / 10</strong><div class="scorebar"></div></div>
+          </div>
+          <div class="project-body">
+            <p class="category">Hackathon project</p><h3>Gamified learning platform</h3>
+            <p>My team created timed quizzes with score tracking, badges, and a dashboard for reviewing progress.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <button class="details" data-project="quiz" aria-label="Explore gamified learning platform"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Explore project</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="experience" class="shell section split">
+    <div data-reveal>
+      <p class="eyebrow">Experience</p>
+      <h2>Internships<em>.</em></h2>
+    </div>
+    <div class="timeline">
+      <article data-reveal><time datetime="2026-12-01">December 1–18, 2026 · 18 days</time>
+        <span class="company-icon" aria-hidden="true"><img src="assets/pulze.png" alt=""></span><h3>R&amp;D Intern</h3><p class="company"><a class="org" href="https://www.pulzebatteries.com/" target="_blank" rel="noopener noreferrer">Pulze Batteries</a> · Coimbatore</p>
+        <p>I worked with the R&amp;D team to complete a 3.2-inch TFT display product for a battery management system. I wrote STM32 firmware to receive battery data over UART and display live readings and alarms on the touchscreen.</p>
+        <button type="button" class="org" id="intern-bms">Explore the BMS display</button>
+      </article>
+      <article data-reveal><time datetime="2025-06">June 2025</time>
+        <span class="company-icon" aria-hidden="true">CO</span><h3>Front-End Developer Intern</h3><p class="company">CRUD Operations Pvt. Ltd. · Chennai</p>
+        <p>I built reusable React components with hooks and fixed performance and layout issues across browsers. I used GitHub for pull requests and joined code reviews and sprint meetings.</p>
+      </article>
+      <article data-reveal><time datetime="2024-12">December 2024</time>
+        <span class="company-icon" aria-hidden="true"><img src="assets/kevell.png" alt=""></span><h3>Flutter Development Intern</h3><p class="company"><a class="org" href="https://kevells.com/" target="_blank" rel="noopener noreferrer">Kevell Corp</a> · Madurai</p>
+        <p>I developed a cross-platform app that gave farmers weather updates and agricultural insights. I connected the app to an API, managed its state, and refined navigation during a four-week internship.</p>
+      </article>
+      <article data-reveal><time datetime="2023-05">May 2023</time>
+        <span class="company-icon" aria-hidden="true">LT</span><h3>Web Development Intern</h3><p class="company"><a class="org" href="https://in.linkedin.com/company/lamda-tech-softics" target="_blank" rel="noopener noreferrer">Lamda Tech Softics</a> · Virudhunagar</p>
+        <p>I built a responsive weather website with the OpenWeatherMap API. It used asynchronous JavaScript to load temperature, humidity, and current conditions.</p>
+      </article>
+    </div>
+  </section>
+  <section id="skills" class="tint">
+    <div class="shell section">
+      <div data-reveal><p class="eyebrow">Skills</p><h2>Technical toolkit<em>.</em></h2></div>
+      <div class="skills-list">
+        <article data-reveal><h3><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg> Embedded systems</h3><p>STM32, ESP32, STM32CubeIDE, GPIO, ADC, sensors, TFT LCDs, battery management systems, firmware development</p></article>
+        <article data-reveal><h3><svg class="icon" aria-hidden="true"><use href="#i-code-xml"/></svg> Programming</h3><p>C, Embedded C, Java, JavaScript, Dart, Python fundamentals</p></article>
+        <article data-reveal><h3><svg class="icon" aria-hidden="true"><use href="#i-monitor-smartphone"/></svg> Web &amp; mobile</h3><p>HTML5, CSS3, React.js, Redux, Bootstrap, Flutter, REST APIs</p></article>
+        <article data-reveal><h3><svg class="icon" aria-hidden="true"><use href="#i-cloud-cog"/></svg> Cloud &amp; tools</h3><p>AWS fundamentals, MySQL, Git, GitHub, Agile development</p></article>
+      </div>
+    </div>
+  </section>
+  <section id="education" class="shell section">
+    <div class="split">
+      <div data-reveal><p class="eyebrow">Education</p><h2>Academic background<em>.</em></h2></div>
+      <div class="timeline">
+        <article data-reveal>
+          <span class="time">2026 – 2028 · In progress</span>
+          <h3>M.E. in Embedded Systems and Technologies</h3><p class="company">Thiagarajar College of Engineering, Madurai</p>
+        </article>
+        <article data-reveal>
+          <span class="time">2022 – 2026 · Completed</span>
+          <h3>B.E. in Computer Science and Engineering</h3><p class="company">Kamaraj College of Engineering and Technology</p>
+        </article>
+      </div>
+    </div>
+    <div class="certs" data-reveal>
+      <h3><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg> Certifications</h3>
+      <ul>
+        <li><b>AWS Certified Cloud Practitioner</b><span>Amazon Web Services</span></li>
+        <li><b>Programming Essentials in Python</b><span>Cisco</span></li>
+        <li><b>Python Fundamentals</b><span>Infosys Springboard</span></li>
+        <li><b>CSS Certification</b><span>HackerRank</span></li>
+      </ul>
+    </div>
+  </section>
+  <section id="resume" class="tint">
+    <div class="shell resume" data-reveal>
+      <div><p class="eyebrow">Resume</p><h2>My resume<em>.</em></h2><p>PDF · 2 pages</p></div>
+      <div class="actions">
+        <a class="btn primary" download="Jayadevaakash-J-Resume.pdf" href="assets/Jayadevaakash-J-Resume.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download Resume</a>
+        <a class="btn secondary" target="_blank" rel="noopener" href="assets/Jayadevaakash-J-Resume.pdf"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg> View in Browser</a>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="shell section split">
+      <div data-reveal>
+        <p class="eyebrow">Contact</p>
+        <h2>Get in touch<em>.</em></h2>
+        <p>Have a question about a project or a role in mind? I’d be happy to hear from you.</p>
+      </div>
+      <div class="contacts" data-reveal>
+        <div><a href="mailto:jdakashooo@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>jdakashooo@gmail.com</a>
+        <button type="button" class="copy" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button><span role="status" class="copied"></span></div>
+        <div><a href="tel:+919342773527"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>+91 93427 73527</a></div>
+        <div><a class="linkedin" href="https://www.linkedin.com/in/jd-akash-9939782a6/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn profile</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="shell footer-row">
+    <a class="mark" href="#home" aria-label="Jayadevaakash J, home"><img src="assets/jd.svg" width="51" height="30" alt="JD."></a>
+    <small>© 2026 Jayadevaakash J</small>
+    <a href="#home">Back to top</a>
+  </div>
+</footer>
+<dialog aria-labelledby="detail-title" id="project-dialog">
+  <div class="dialog-body">
+    <button class="close" type="button" aria-label="Close project" autofocus><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <p class="eyebrow" id="detail-type"></p>
+    <h2 id="detail-title"></h2>
+    <div id="detail-copy"></div>
+    <div class="demo">
+      <p class="demo-label"></p>
+      <div id="sample"></div>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
